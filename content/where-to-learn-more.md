@@ -27,6 +27,7 @@ We're slowly building a list of places we recommend. Opening an [issue](https://
 - [Shibari Lounge](https://www.shibarilounge.com/), Antwerp - workshops and community events
 - [Studio TIEY](https://tiey.eu), Antwerp - shibari classes, trainings, workshops and community events
 - [Atelier Mae](https://www.atelier-mae-shibari.com), Namur - shibari classes and rope jams, in French
+- [Mokuren Rope Salon](https://mokurenropesalon.be), Blegny (Liège) - shibari classes, workshops and monthly rope jams, in French
 - Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### Germany
