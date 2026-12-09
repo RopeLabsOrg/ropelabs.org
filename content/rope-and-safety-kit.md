@@ -41,7 +41,7 @@ We recommend avoiding cheap “bondage rope” sold for decoration or novelty us
 
 Natural rope is like a high-end carbon steel knife. It needs care but rewards attention with feel and precision. POSH or Hempex is the stainless steel workhorse. It tolerates rough use and easy cleaning. Both work well; the choice comes down to maintenance and preference.
 
-If you want the long version, Tsuri Neko's handbook sets [POSH against jute](https://shop.tsurineko.org/en/handbook/posh-vs-jute) in detail.
+If you want the long version, Tsuri Neko's handbook sets [POSH against jute](https://shop.tsurineko.org/en/handbook/posh-vs-jute) in detail, and [jute against hemp](https://shop.tsurineko.org/en/handbook/jute-vs-hemp) for the natural fibres.
 
 ### Starter kits
 
@@ -55,7 +55,7 @@ If you are unsure whether to choose jute, POSH, or a mix, we are happy to talk i
 ### Buying tips
 
 - Natural rope varies in strength; synthetic rope ships with tested load ratings
-- Start with at least three matching lengths
+- Start with at least three matching lengths. Why 8 m, and when shorter or longer helps: [rope length](https://shop.tsurineko.org/en/handbook/rope-length)
 - Ask whether natural rope is pre-treated or needs breaking in
 - Avoid stretchy cord, decorative rope, or novelty kits
 
@@ -112,7 +112,7 @@ We maintain a short list of trusted sellers. Suggestions via GitHub issues or pu
 
 #### Our rope space
 
-- **[Tsuri Neko](https://shop.tsurineko.org/en)** – Leuven, Belgium, run by one of our organisers. The same Ogawa jute and POSH we hand out at events; ships within the EU only.
+- **[Tsuri Neko](https://shop.tsurineko.org/en)** – Leuven, Belgium, run by one of our organisers. The same [Ogawa jute](https://shop.tsurineko.org/en/products/jute-6mm-8m), [POSH](https://shop.tsurineko.org/en/products/posh-5mm-8m), [EMT shears](https://shop.tsurineko.org/en/products/emt-shears) and [folding shears](https://shop.tsurineko.org/en/products/folding-heavy-duty-shears) we hand out at events; ships within the EU only.
 
 For a longer list, the handbook has a [guide to buying shibari rope in the Benelux](https://shop.tsurineko.org/en/handbook/buy-rope-benelux).
 
