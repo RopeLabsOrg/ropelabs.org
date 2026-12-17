@@ -95,6 +95,7 @@ We're slowly building a list of places we recommend. Opening an [issue](https://
 - [Rope365](https://rope365.com) - daily rope tutorials and technique videos
 - [Two Knotty Boys](https://twoknottyboys.com) - tutorials and educational content
 - [Rope Connections](https://ropeconnections.com) - online workshops and community resources
+- [Twisted Windows](https://twistedwindows.com/bondagesafety/) - online reference on bondage safety, including nerve damage and first aid
 - [FetLife.com](https://fetlife.com) - social network & event listings
 
 ## Related pages
