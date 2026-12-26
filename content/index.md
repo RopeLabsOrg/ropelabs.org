@@ -10,9 +10,9 @@ sidebarSummary: A small, queer-friendly group of rope enthusiasts, building a fr
 
 ## [40C3](/40c3)
 
-We're at 40C3 (Chaos Communication Congress) in Hamburg, 27 to 30 December. Come and nerd out about rope with us at our assembly.
+We're at 40C3 (Chaos Communication Congress) in Hamburg, 27 to 30&nbsp;December. Come and nerd out about rope with us at our assembly.
 
-We have books to read and rope to borrow, and we can help you with a first tie. We're also running beginner workshops with [KinkyGeeks](https://kinkygeeks.de), and a rope jam on the last day.
+We have books to read and rope to borrow, and can help you with a first tie. We're also running beginner workshops with [KinkyGeeks](https://kinkygeeks.de), and a jam on the last day.
 
 [Find us at 40C3 →](/40c3)
 
@@ -22,7 +22,7 @@ We have books to read and rope to borrow, and we can help you with a first tie. 
 
 We are a small, queer-friendly group of rope bondage (shibari) enthusiasts. We build a friendly, respectful space to explore rope safely, learn together, and support each other.
 
-Whether you're brand new or have years of experience, you're welcome at RopeLabs!
+Whether you're brand new or have years of experience, you're welcome here!
 
 We mostly run spaces at European hacker camps and community events. Recent events include EMF, Bornhack, Fri3d Camp, WHY2025, and Congress.
 
@@ -121,7 +121,7 @@ RopeLabs is a queer-friendly, sex-positive, and inclusive environment.
 
 - Respect personal space and boundaries.
 - Wear what you want, though loose-fitting clothes may get in the way when tying.
-- A minimum level of coverage is required at all times, as might be expected in a gym.
+- A minimum level of coverage is required at all times, as you'd expect in a gym.
 - Shoes off on any matting or carpet.
 - Take care of each other. If you are unsure, ask an organiser or experienced community member.
 - You must have explicit permission from one of the organisers before using our suspension frame.
