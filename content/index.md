@@ -13,6 +13,12 @@ Whether you're brand new or have years of experience, you're welcome at RopeLabs
 
 Want to hang with us? Send a message (via [FetLife](https://fetlife.com/RopeLabs) or [Mastodon](https://chaos.social/@RopeLabs)) so we can get you a group chat, or find us at an event and ask.
 
+## 📍 Current Event: [40C3](/40c3)
+
+We're at 40C3 (Chaos Communication Congress) in Hamburg, 27 to 30 December. Come and nerd out about rope with us at our assembly. We have books to read and rope to borrow, and we can help you with a first tie. We're also running beginner workshops with [KinkyGeeks](https://kinkygeeks.de), and a rope jam on the last day.
+
+[Find us at 40C3 →](/40c3)
+
 ## 🎪 What we offer
 
 We host beginner lessons, peer-to-peer support, and open rope jams.
