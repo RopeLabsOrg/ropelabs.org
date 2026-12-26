@@ -97,7 +97,8 @@ backdrop-filter: blur(6px); padding: 2rem;`
 ## Typography
 
 - **Family:** `system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`
-- **Scale:** h1 2rem, h2 1.5rem, h3 1.15rem, body 1.0625rem
+- **Scale:** h1 2rem, h2 1.5rem, h3 1.15rem, body 1.0625rem (1.125rem
+  from 768px)
 - **Leading:** 1.65
 - **Wrapping:** body text uses `text-wrap: pretty`, so lines fill the measure
   and the odd short last line is fine. `balance` is for headings only: on body
@@ -107,7 +108,8 @@ backdrop-filter: blur(6px); padding: 2rem;`
 ## Spacing & layout
 
 - 8px grid
-- Text measure 59ch, plus a left margin on desktop for the heading emoji
+- Text measure 59ch (about 670px and 77 characters a line on desktop; keep
+  the average under 80), plus a left margin on desktop for the heading emoji
 
 ## Voice rules
 

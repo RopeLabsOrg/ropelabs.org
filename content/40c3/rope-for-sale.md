@@ -85,7 +85,7 @@ Donations beyond the cost of our equipment go to the RopeLabs organisation to fu
 
 We're in Hall B2 on the ground floor, next to KinkyGeeks. [Find us on c3nav](https://40c3.c3nav.de/l/f1f52c13-6b17-4b66-a0d1-5a182f224682/).
 
-If nobody's there, call us on DECT: **64367 (6-HEMP)** or **95883 (9-JUTE)**.
+If nobody's there, call us on DECT: **64367&nbsp;(6&#8209;HEMP)** or **95883&nbsp;(9&#8209;JUTE)**.
 
 ## Related pages
 

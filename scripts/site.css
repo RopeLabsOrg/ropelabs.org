@@ -11,6 +11,11 @@ body {
   font-size: 1.0625rem;
   line-height: 1.65;
 }
+@media (min-width: 768px) {
+  body {
+    font-size: 1.125rem;
+  }
+}
 
 .link,
 .content a {
