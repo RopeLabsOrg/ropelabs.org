@@ -11,6 +11,11 @@ body {
   font-size: 1.0625rem;
   line-height: 1.65;
 }
+@media (min-width: 768px) {
+  body {
+    font-size: 1.125rem;
+  }
+}
 
 .link,
 .content a {
@@ -39,12 +44,12 @@ body {
 .content > :first-child {
   margin-top: 0;
 }
-/* balance, not pretty: pretty still leaves two or three words on a last line. */
+/* pretty, not balance: balance breaks every line early to even them out. */
 .content p,
 .content li {
   max-width: 59ch;
   overflow-wrap: break-word;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 .content p,
 .content ul,
@@ -149,7 +154,7 @@ body {
   font-weight: 600;
 }
 .content .notice dd {
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 .content .notice > p:nth-last-child(2) {
   margin-bottom: 0.25rem;

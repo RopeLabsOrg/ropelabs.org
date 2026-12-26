@@ -133,7 +133,7 @@ For a longer list, the handbook has a [guide to buying shibari rope in the Benel
 
 Many rope spaces and workshops sell rope and safety equipment. They often know which suppliers suit their teaching style.
 
-Nautical shops can also stock suitable 5–6 mm low-stretch synthetic cord for practice.
+Nautical shops can also stock suitable 5–6&nbsp;mm low-stretch synthetic cord for practice.
 
 ## Rope treatment
 

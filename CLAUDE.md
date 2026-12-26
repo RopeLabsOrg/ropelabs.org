@@ -80,7 +80,7 @@ Canonical tokens live in `../DESIGN.md` (umbrella). This repo's local
   both templates.
 - Markdown can use the `notice` and `sessions` blocks (see `content/40c3.md`),
   and `toc: true` in the front matter adds a section list. `DESIGN.md` says when.
-- No line with only two or three leftover words, on desktop or phone.
+- Body text fills its lines (`text-wrap: pretty`). Only headings are balanced.
 
 ## Voice rules
 
