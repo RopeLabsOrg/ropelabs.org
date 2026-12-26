@@ -85,7 +85,7 @@ You can follow us at:
 You can donate in the following ways:
 
 - **Cash** in our donation box at events and assemblies
-- **Card payment** at events and assemblies (3% fee)
+- **Card payment** at events and assemblies (we pay a 3% fee)
 
 All donations beyond the cost of our equipment go to the RopeLabs organisation to fund future events and activities, not to individuals. For more information, see our [Donate page](/donate).
 
