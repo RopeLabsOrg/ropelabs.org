@@ -46,10 +46,10 @@ a fresh Pages checkout.
 
 Absolute URLs are NOT checked, `https://ropelabs.org/…` included, so the three
 event links on the homepage can rot silently and a same-site link written in
-full skips the check. No PR job runs it either. `pages.yml` fires on push to
-`main` or manual dispatch, and the reusable workflow's build step runs the same
-link check, so a broken internal link merges green, fails the deploy, and leaves
-the live site frozen on the previous build. There is no unit-test framework;
+full skips the check. `ci.yml` runs it on every pull request, and the reusable
+Pages workflow's build step runs the same check on push to `main`, so a broken
+link that reaches `main` fails the deploy and leaves the live site frozen on the
+previous build. There is no unit-test framework;
 `smb.config.ts` is untested.
 
 Deferred infrastructure work is tracked in `TODOS.md`.

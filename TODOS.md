@@ -2,29 +2,6 @@
 
 ## Infrastructure
 
-### Run the link check before merge, not after
-
-**What:** Add a `pull_request`-triggered GitHub Actions job that runs `bun run test`.
-
-**Why:** `bun run test` renders every page and fails on any relative internal
-link that does not resolve, but nothing runs it on a pull request.
-`.github/workflows/pages.yml` triggers only on push to `main` or manual
-dispatch, and its `build:pages` step runs the same check after the merge rather
-than before it. A PR with a broken internal link merges green,
-the `build` job then throws, `deploy` (which `needs: build`) never runs, and
-GitHub Pages keeps serving the previous build. The change reads as merged and
-the live site silently never updates.
-
-**Context:** Found by both adversarial passes during the /ship of
-`claude/previous-events-2026`. The job is small: checkout, `oven-sh/setup-bun`,
-`bun install --frozen-lockfile`, `bun run test`. `shop.tsurineko.org`'s
-`.github/workflows/ci.yml` is the ecosystem reference for the shape, and the
-umbrella CLAUDE.md already documents "CI green gates deploy" as canonical.
-
-**Effort:** S
-**Priority:** P2
-**Depends on:** None
-
 ### Trailing-slash paths pass the link check and 404 in production
 
 **What:** `https://ropelabs.org/39c3` returns 200; `https://ropelabs.org/39c3/`
@@ -44,6 +21,12 @@ Current links use the correct no-slash form, so nothing is broken today.
 **Depends on:** None
 
 ## Completed
+
+### Run the link check before merge, not after (2026-12-26)
+
+`.github/workflows/ci.yml` runs `bun run test` on every pull request, so a broken
+internal link shows up on the PR instead of failing the deploy after the merge.
+It is not a required check, so a PR can still be merged while it is red.
 
 ### Publish and adopt simple-markdown-builder 2.1.0 (2026-11-25)
 
