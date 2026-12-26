@@ -16,7 +16,7 @@ Your donations help us continue providing rope workshops, educational resources,
 You can donate in the following ways:
 
 - **Cash** in our donation box at events and assemblies
-- **Card payment** at events and assemblies (3% fee)
+- **Card payment** at events and assemblies (we pay a 3% fee)
 
 ## Where Your Money Goes
 
