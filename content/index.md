@@ -80,11 +80,11 @@ If you have songs to suggest, **please add them to the below collaborative playl
 
 You can follow us at:
 
-#### **RopeLabs**
+### **RopeLabs**
 
 - **RopeLabs** - [FetLife](https://fetlife.com/RopeLabs), [Mastodon](https://chaos.social/@RopeLabs)
 
-#### **Organisers**
+### **Organisers**
 
 - **DoodleMe** - [FetLife](https://fetlife.com/DoodleMe) - [Tsuri Neko Rope Space](https://tsurineko.org), Leuven, Belgium
 - **simon_fredrikson** - [FetLife](https://fetlife.com/simon_fredrikson)

@@ -27,7 +27,7 @@ Your contributions help us:
 - Purchase and maintain shared equipment (rope, safety gear, mats, etc.)
 - Cover costs for workshops and educational materials
 - Support assembly and village spaces at events
-- Provide practice rope and safety equipment on a pay-what-you-want basis
+- Provide practice rope and safety equipment on a pay‑what‑you‑want basis
 - Build and maintain our community resources
 
 We operate on a not-for-profit basis, and all funds are used to support the RopeLabs community and our mission of creating safe, accessible spaces for rope education and practice.
