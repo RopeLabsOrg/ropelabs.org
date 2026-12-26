@@ -5,6 +5,7 @@ sidebarTitle: Rope & Safety
 sidebarSummary: Rope and shears you can take home from our assembly at 40C3. Pay what you want.
 backLinkHref: /40c3
 backLinkLabel: Back to 40C3
+toc: true
 ---
 
 # Rope & Safety Kit at 40C3
@@ -17,33 +18,43 @@ You're just as welcome at our assembly if you don't take anything home. We have 
 
 ### Rope
 
-All of it is ready to tie and comes in 8 m lengths.
+All of it is ready to tie and comes in 8&nbsp;m lengths.
 
-- **POSH · 5 mm**  
-  A soft, washable synthetic that handles a little like jute. Beige, brown, dark blue, neon orange, purple or red. We can cut other lengths if you ask.  
-  **Suggested donation: € 20 for 8 m**
+- **POSH · 5&nbsp;mm**
 
-- **Ogawa jute · 6 mm**  
-  Traditional Japanese jute, softened and finished by hand in Leuven. It has the smell and feel of natural fibre, and needs more care than POSH.  
-  **Suggested donation: € 20 for 8 m**
+  A soft, washable synthetic that handles a little like jute. Beige, brown, dark blue, neon orange, purple or red. We can cut other lengths if you ask.
 
-- **Kiyomi "JBO-free" jute · 6 mm**  
-  Jute made with soybean-based oil instead of JBO, the petroleum oil used on most jute, our Ogawa included. The suggestion is higher because it costs us more.  
-  **Suggested donation: € 25 for 8 m**
+  **Suggested donation: €&nbsp;20 for 8&nbsp;m**
+
+- **Ogawa jute · 6&nbsp;mm**
+
+  Traditional Japanese jute, softened and finished by hand in Leuven. It has the smell and feel of natural fibre, and needs more care than POSH.
+
+  **Suggested donation: €&nbsp;20 for 8&nbsp;m**
+
+- **Kiyomi "JBO-free" jute · 6&nbsp;mm**
+
+  Jute made with soybean-based oil instead of JBO, the petroleum oil used on most jute, our Ogawa included. The suggestion is higher because it costs us more.
+
+  **Suggested donation: €&nbsp;25 for 8&nbsp;m**
 
 ### Shears
 
-- **EMT shears**  
-  Simple shears with a blunt tip that slides under the rope. They take more than one squeeze to get through it, and go dull after a handful of cuts. Orange or black.  
-  **Suggested donation: € 5**
+- **EMT shears**
 
-- **Folding shears**  
-  Heavy-duty shears that fold up and clip to your belt. When we tested them, they cut our rope in one squeeze, even under tension.  
-  **Suggested donation: € 25**
+  Simple shears with a blunt tip that slides under the rope. They take more than one squeeze to get through it, and go dull after a handful of cuts. Orange or black.
+
+  **Suggested donation: €&nbsp;5**
+
+- **Folding shears**
+
+  Heavy-duty shears that fold up and clip to your belt. When we tested them, they cut our rope in one squeeze, even under tension.
+
+  **Suggested donation: €&nbsp;25**
 
 ## If you're starting out
 
-We'd suggest **three matching 8 m ropes and a pair of EMT shears**. That gives you plenty to practise with at home. The suggested donation comes to € 65 with POSH or Ogawa jute, or € 80 with Kiyomi.
+We'd suggest **three matching 8&nbsp;m ropes and a pair of EMT shears**. That gives you plenty to practise with at home. The suggested donation comes to €&nbsp;65 with POSH or Ogawa jute, or €&nbsp;80 with Kiyomi.
 
 You don't need all of that on day one. A single rope is enough to practise a single column tie.
 
@@ -66,7 +77,9 @@ Keep safety cutters within reach every time you tie, somewhere you both know abo
 
 The amounts above are suggestions, so please give what you can afford. We take cash and card (we pay a 3% fee on card payments).
 
-The rope and shears come from [Tsuri Neko](https://tsurineko.org), the Leuven rope space one of our organisers runs. Donations beyond the cost of our equipment go to the RopeLabs organisation to fund future events, not to individuals. You can read more on our [Donate page](/donate).
+The rope and shears come from [Tsuri Neko](https://tsurineko.org), the Leuven rope space one of our organisers runs.
+
+Donations beyond the cost of our equipment go to the RopeLabs organisation to fund future events, not to individuals. You can read more on our [Donate page](/donate).
 
 ## Where to find us
 

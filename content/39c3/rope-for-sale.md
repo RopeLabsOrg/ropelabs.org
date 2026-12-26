@@ -5,6 +5,7 @@ sidebarTitle: Rope & Safety
 sidebarSummary: Get practice-ready shibari rope and safety cutters on a pay-what-you-want basis at 39c3. Choose from jute, POSH, and safety equipment.
 backLinkHref: /39c3
 backLinkLabel: Back to 39c3
+toc: true
 ---
 
 # Rope & Safety Kit for Sale at 39c3
@@ -19,24 +20,34 @@ We offer practice-ready 8m shibari ropes and safety equipment on a **pay-what-yo
 
 We focus on ropes that handle well for shibari and kinbaku.
 
-- **Ogawa Jute · 6 mm**  
-  Hand treated Japanese jute with a smooth, responsive feel.  
+- **Ogawa Jute · 6 mm**
+
+  Hand treated Japanese jute with a smooth, responsive feel.
+
   **Our cost: €15 / 8m** (donate what you can afford)
 
-- **POSH · 5 mm**  
-  Low-stretch, washable synthetic that handles like natural rope, known working limit.  
+- **POSH · 5 mm**
+
+  Low-stretch, washable synthetic that handles like natural rope, known working limit.
+
   **Our cost: €15 / 8m** (donate what you can afford)
 
-- **Basic safety scissors**  
-  Simple trauma shears for safe rope cutting.  
+- **Basic safety scissors**
+
+  Simple trauma shears for safe rope cutting.
+
   **Our cost: €3** (donate what you can afford)
 
-- **Folding Emergency Response Shears**  
-  Heavy duty multifunctional shears with strap cutter, glass breaker and holster.  
+- **Folding Emergency Response Shears**
+
+  Heavy duty multifunctional shears with strap cutter, glass breaker and holster.
+
   **Our cost: €20** (donate what you can afford)
 
-- **Rope Spikes**  
-  Shibari rope spikes in two styles: print spikes that leave decorative marks, and standard spikes for intense sensation.  
+- **Rope Spikes**
+
+  Shibari rope spikes in two styles: print spikes that leave decorative marks, and standard spikes for intense sensation.
+
   **Our cost: €1** (donate what you can afford)
 
 Ask at the assembly if you want us to set rope aside, or find us after workshops and jams.
@@ -86,7 +97,11 @@ Here is the quick version if you just want to decide and go:
   - Slightly different feel but very forgiving for newer riggers.
   - Known and measured working limit, good for suspension work.
 
-Stuck on how to choose? Natural rope is the high-end Japanese carbon steel blade. It needs care, but rewards you with feel, performance, and beauty. POSH or Hempex is the stainless steel workhorse. It handles rough use and you can throw it in the wash without worry. Both “cut” the same, so it comes down to what you enjoy looking after and working with.
+Stuck on how to choose? Natural rope is the high-end Japanese carbon steel blade. It needs care, but rewards you with feel, performance, and beauty.
+
+POSH or Hempex is the stainless steel workhorse. It handles rough use and you can throw it in the wash without worry.
+
+Both “cut” the same, so it comes down to what you enjoy looking after and working with.
 
 Not sure what suits your hands, body, or play style?  
 Find us at the assembly and we will happily nerd out about rope with you.

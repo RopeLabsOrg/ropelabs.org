@@ -4,49 +4,10 @@
     {{> partials/head.html}}
   </head>
   <body class="min-h-full text-ink">
-    <div class="relative isolate overflow-hidden">
-      <div
-        class="mx-auto flex w-full max-w-5xl flex-col gap-10 px-6 py-12 lg:flex-row lg:gap-16 lg:px-10"
-      >
-        <aside class="lg:w-1/4">
-          <a
-            href="{{BACK_LINK_HREF}}"
-            class="inline-flex items-center gap-2 text-ink hover:text-primary hover:underline"
-            aria-label="{{BACK_LINK_LABEL}}"
-          >
-            <span aria-hidden="true">←</span>
-            {{BACK_LINK_LABEL}}
-          </a>
-          <div
-            class="mt-6 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-6 text-sm shadow-sm backdrop-blur"
-          >
-            <img
-              src="/img/logo_small.png"
-              alt="RopeLabs logo"
-              class="mb-4 h-16 w-16"
-            />
-            <p class="font-semibold text-ink">{{SIDEBAR_TITLE}}</p>
-            <p class="mt-2 text-muted">{{SIDEBAR_SUMMARY}}</p>
-          </div>
-        </aside>
-        <main
-          class="prose prose-slate max-w-none lg:w-3/4 prose-a:text-secondary hover:prose-a:text-primary prose-strong:text-ink prose-headings:text-ink"
-        >
-          {{BODY}}
-        </main>
-      </div>
-      <footer class="border-t border-primary/10 bg-ink text-white">
-        <div
-          class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-6 py-6 text-sm"
-        >
-          {{> partials/footer-contact.html}} {{#UPDATED}}
-          <span class="text-white/70"
-            >Updated <time datetime="{{UPDATED_ISO}}">{{UPDATED}}</time></span
-          >
-          {{/UPDATED}}
-        </div>
-      </footer>
-    </div>
-    {{> partials/scripts.html}}
+    {{> partials/header.html}}
+    <main class="content mx-auto max-w-page px-5 pb-16 pt-10 md:pl-20 md:pr-6">
+      {{BODY}}
+    </main>
+    {{> partials/footer.html}} {{> partials/scripts.html}}
   </body>
 </html>

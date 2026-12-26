@@ -1,3 +1,232 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/*
+ * Plain rules, outside Tailwind's layers: Tailwind only scans the templates,
+ * so it would drop any class used in content/*.md or added by smb.config.ts.
+ */
+
+body {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.link,
+.content a {
+  color: var(--color-secondary);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  text-underline-offset: 0.18em;
+}
+.link:hover,
+.content a:hover {
+  color: var(--color-primary);
+  text-decoration-color: currentColor;
+}
+
+/* A length of twisted rope, after the ring in the logo. */
+.rope {
+  --strand: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 12'%3E%3Cpath fill='none' stroke='%23000' stroke-width='5.4' stroke-linecap='round' d='M-10 8.4C-6 8.4-4 3.6 0 3.6M4 8.4C8 8.4 10 3.6 14 3.6'/%3E%3C/svg%3E");
+  height: 12px;
+  background: var(--color-primary);
+  -webkit-mask: var(--strand) 0 0/14px 12px repeat-x;
+  mask: var(--strand) 0 0/14px 12px repeat-x;
+}
+
+/* Page text */
+
+.content > :first-child {
+  margin-top: 0;
+}
+/* balance, not pretty: pretty still leaves two or three words on a last line. */
+.content p,
+.content li {
+  max-width: 59ch;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+.content p,
+.content ul,
+.content ol {
+  margin-bottom: 1rem;
+}
+.content ul,
+.content ol {
+  padding-left: 1.25rem;
+}
+.content ul {
+  list-style: disc;
+}
+.content ol {
+  list-style: decimal;
+}
+.content li {
+  margin: 0.35rem 0;
+}
+.content li p:not(:last-child) {
+  margin-bottom: 0.25rem;
+}
+.content li::marker {
+  color: var(--color-primary);
+}
+.content strong {
+  font-weight: 600;
+}
+
+.content h1,
+.content h2,
+.content h3,
+.content h4 {
+  position: relative;
+  font-weight: 650;
+  line-height: 1.25;
+  text-wrap: balance;
+  scroll-margin-top: 1.5rem;
+}
+.content h1 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  letter-spacing: -0.015em;
+}
+.content h2 {
+  margin: 3rem 0 0.75rem;
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
+}
+.content h3 {
+  margin: 1.75rem 0 0.5rem;
+  font-size: 1.15rem;
+}
+.content h4 {
+  margin: 1.5rem 0 0.25rem;
+}
+
+/* The emoji that opens a heading, split out by smb.config.ts. */
+.content .mark {
+  margin-right: 0.4em;
+  letter-spacing: 0;
+}
+@media (min-width: 768px) {
+  .content .mark {
+    position: absolute;
+    right: 100%;
+    margin-right: 1.25rem;
+    white-space: nowrap;
+  }
+}
+
+/* The one loud thing on a page: what is on now, or an event's key facts. */
+.content .notice {
+  margin: 0 -0.5rem 2.5rem;
+  padding: 1.25rem 1.25rem 1rem;
+  border-radius: 20px;
+  background: var(--color-primary);
+  color: var(--color-surface-strong);
+}
+.content .notice a {
+  color: inherit;
+}
+.content .notice :focus-visible {
+  outline-color: var(--color-surface-strong);
+}
+.content .notice h2 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+.content .notice > :last-child {
+  margin-bottom: 0;
+}
+.content .notice .label {
+  margin: 0;
+  font-weight: 600;
+}
+.content .notice dl {
+  display: grid;
+  gap: 0.75rem;
+}
+.content .notice dt {
+  font-weight: 600;
+}
+.content .notice dd {
+  text-wrap: balance;
+}
+.content .notice > p:nth-last-child(2) {
+  margin-bottom: 0.25rem;
+}
+.content .notice dd a,
+.content .notice > p:last-child a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+.content .notice > p:last-child {
+  font-weight: 600;
+}
+@media (min-width: 768px) {
+  .content .notice {
+    margin-left: -3.5rem;
+    margin-right: 0;
+    padding: 1.75rem 2rem 1.5rem;
+  }
+  .content .notice dl > div {
+    display: grid;
+    grid-template-columns: 8.5rem 1fr;
+    gap: 1rem;
+  }
+  .content .notice dd a {
+    display: inline;
+  }
+}
+
+/* Workshop sessions: a heading, then a line starting with the day and time. */
+.content .sessions h3 {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-border);
+}
+.content .sessions h3 + p {
+  margin-bottom: 0.25rem;
+  color: var(--color-muted);
+}
+.content .sessions h3 + p strong {
+  color: var(--color-primary);
+}
+
+.content .toc {
+  margin-top: 1.5rem;
+}
+.content .toc p {
+  margin: 0;
+  font-weight: 600;
+}
+.content .toc ul {
+  padding: 0;
+  list-style: none;
+  text-wrap: balance;
+}
+.content .toc li {
+  display: inline-block;
+  margin: 0 1.25rem 0 0;
+}
+.content .toc a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+
+/* Lists of links and session titles need room for a thumb. */
+@media (max-width: 767px) {
+  .content li {
+    margin: 0.5rem 0;
+  }
+  .content li:not(.toc li) a {
+    display: inline-block;
+    margin-block: -0.5rem;
+    padding-block: 0.5rem;
+  }
+  .content .sessions h3 a {
+    display: inline-block;
+    margin-block: -0.7rem;
+    padding-block: 0.7rem;
+  }
+}
