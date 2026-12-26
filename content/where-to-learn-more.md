@@ -5,6 +5,7 @@ sidebarTitle: Learn More
 sidebarSummary: Find rope spaces, workshops, and online learning resources for shibari and rope bondage.
 backLinkHref: /
 backLinkLabel: Back to RopeLabs
+toc: true
 ---
 
 # 🧑‍🏫 Where to learn more?

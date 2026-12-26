@@ -5,6 +5,7 @@ sidebarTitle: Rope & Safety
 sidebarSummary: Rope and safety gear at events on a donation basis, plus trusted places to buy quality shibari rope and cutters.
 backLinkHref: /
 backLinkLabel: Back to RopeLabs
+toc: true
 ---
 
 # Rope & Safety Kit
@@ -39,7 +40,9 @@ We recommend avoiding cheap “bondage rope” sold for decoration or novelty us
 - Slightly different feel, very forgiving for newer riggers
 - Known breaking strength, suitable for suspension when used correctly
 
-Natural rope is like a high-end carbon steel knife. It needs care but rewards attention with feel and precision. POSH or Hempex is the stainless steel workhorse. It tolerates rough use and easy cleaning. Both work well; the choice comes down to maintenance and preference.
+Natural rope is like a high-end carbon steel knife. It needs care but rewards attention with feel and precision.
+
+POSH or Hempex is the stainless steel workhorse. It tolerates rough use and easy cleaning. Both work well; the choice comes down to maintenance and preference.
 
 If you want the long version, Tsuri Neko's handbook sets [POSH against jute](https://shop.tsurineko.org/en/handbook/posh-vs-jute) in detail, and [jute against hemp](https://shop.tsurineko.org/en/handbook/jute-vs-hemp) for the natural fibres.
 
