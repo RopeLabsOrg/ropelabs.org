@@ -9,7 +9,7 @@ backLinkLabel: Back to 39c3
 
 # Rope & Safety Kit for Sale at 39c3
 
-**This page is from December 2025**, so the prices and DECT numbers are out of date. See [what we have at 40C3](/40c3#rope-to-take-home) instead.
+**This page is from December 2025**, so the prices and DECT numbers are out of date. See [what we have at 40C3](/40c3/rope-for-sale) instead.
 
 Want to go home with rope you can use right away?
 
