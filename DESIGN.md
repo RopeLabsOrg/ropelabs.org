@@ -99,10 +99,10 @@ backdrop-filter: blur(6px); padding: 2rem;`
 - **Family:** `system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`
 - **Scale:** h1 2rem, h2 1.5rem, h3 1.15rem, body 1.0625rem
 - **Leading:** 1.65
-- **No short last lines.** A line holding only two or three leftover words is
-  a defect. Text is set with `text-wrap: balance`, which browsers drop on long
-  paragraphs, so keep a paragraph under about six lines on a phone, and start a new
-  paragraph rather than a hard line break.
+- **Wrapping:** body text uses `text-wrap: pretty`, so lines fill the measure
+  and the odd short last line is fine. `balance` is for headings only: on body
+  text it breaks every line early. Start a new paragraph rather than a hard
+  line break.
 
 ## Spacing & layout
 
