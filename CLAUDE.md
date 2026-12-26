@@ -25,8 +25,12 @@ and in classes, not from search.
   `smb` CLI, configured in `smb.config.ts` at the repo root
 - HTML templates in `scripts/`: `template.html` and `homepage-template.html`
   hold only what differs between them and pull the rest from
-  `scripts/partials/` with `{{> partials/…}}`. The inline Tailwind config and
-  the `:root` CSS variables live in `scripts/partials/head.html`
+  `scripts/partials/` with `{{> partials/…}}`. The `:root` CSS variables live
+  in `scripts/partials/head.html`
+- Tailwind 3: `tailwind.config.js` holds the theme, and the `onPagesWritten`
+  hook in `smb.config.ts` builds `scripts/site.css` into `docs/css/site.css`
+  (gitignored). It only scans `scripts/**/*.html`, so a utility class used in
+  `content/*.md` gets no CSS
 - Deploy: GitHub Pages on push to `main`, via the reusable workflow in
   `simple-markdown-builder` (pinned to a release tag)
 - Prettier via `bun run format`

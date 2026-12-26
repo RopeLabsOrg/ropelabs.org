@@ -1,3 +1,4 @@
+import { $ } from 'bun'
 import { defineConfig } from 'simple-markdown-builder'
 
 export default defineConfig({
@@ -31,5 +32,10 @@ export default defineConfig({
     html: true,
     linkify: true,
     typographer: true,
+  },
+  // Here rather than in a package.json script because the Pages workflow calls
+  // `smb build` directly.
+  onPagesWritten: async (_plans, outputDir) => {
+    await $`bunx tailwindcss -i scripts/site.css -o ${outputDir}/css/site.css --minify`.quiet()
   },
 })
