@@ -214,7 +214,7 @@ body {
   align-items: center;
 }
 
-/* Lists of links need room for a thumb. */
+/* Lists of links and session titles need room for a thumb. */
 @media (max-width: 767px) {
   .content li {
     margin: 0.5rem 0;
@@ -223,5 +223,10 @@ body {
     display: inline-block;
     margin-block: -0.5rem;
     padding-block: 0.5rem;
+  }
+  .content .sessions h3 a {
+    display: inline-block;
+    margin-block: -0.7rem;
+    padding-block: 0.7rem;
   }
 }
