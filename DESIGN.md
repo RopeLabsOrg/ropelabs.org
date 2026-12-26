@@ -1,6 +1,6 @@
 # ropelabs.org — Design System (local mirror)
 
-Synced from `../DESIGN.md` (rope-sites umbrella) on 2026-04-22.
+Synced from `../DESIGN.md` (rope-sites umbrella) on 2026-12-26.
 
 If tokens need to change, edit the umbrella `../DESIGN.md` first, then re-sync
 here and update the sync date above. See `../docs/ecosystem-palette.md` for
@@ -12,21 +12,21 @@ Shared across the rope-sites design system. The full site list and the
 reference implementation live in the umbrella repo — see `../DESIGN.md`.
 
 **Palette philosophy:** Japanese craft references — not fetish cliché. Sumi
-(墨) is calligraphy ink. Kinari (生成り) is unbleached cotton/paper. Matcha
-(抹茶) for the teaching accent.
+(墨) is calligraphy ink. Kinari (生成り) is unbleached cotton/paper. The accent is
+the brown of the rope in our own logo.
 
 ## Two visual families
 
-| Family                   | Accent               |
-| ------------------------ | -------------------- |
-| Tsuri Neko               | kakiiro `#c2562a`    |
-| **RopeLabs (this repo)** | **matcha `#5f6b3a`** |
+| Family                   | Accent                   |
+| ------------------------ | ------------------------ |
+| Tsuri Neko               | kuwairo `#785337`        |
+| **RopeLabs (this repo)** | **rope brown `#623b20`** |
 
 RopeLabs shares anchors (page, ink, link) with the other family and shifts
-only the accent. Matcha reads "growth / learning" without drifting
-off-family. Per-site assignments live in the umbrella repo.
+only the accent. It was matcha until 2026-12-26. Per-site assignments live in
+the umbrella repo.
 
-## Tokens (matcha variant)
+## Tokens
 
 ```css
 :root {
@@ -36,10 +36,10 @@ off-family. Per-site assignments live in the umbrella repo.
   --color-text: #1a2332; /* sumi — near-black indigo */
   --color-muted: #5a6372; /* WCAG AA on kinari (4.5:1+) */
   --color-border: rgba(26, 35, 50, 0.14);
-  --color-primary: #5f6b3a; /* matcha — teaching accent */
-  --color-primary-hover: #4d5730;
+  --color-primary: #623b20; /* rope brown, from the logo */
+  --color-primary-hover: #4a2c17;
   --color-secondary: #2c4a6b; /* aizome — indigo (links) */
-  --color-highlight: #5f6b3a;
+  --color-highlight: #623b20;
   --color-danger: #8a2a2a;
   --color-focus: #2c4a6b;
 }
@@ -62,13 +62,27 @@ a:hover {
 }
 ```
 
-**Contrast verified:** body text ~15:1, muted ~5.8:1. Both pass WCAG AA.
+**Contrast verified:** body text ~15:1, muted ~5.8:1, rope brown ~8.8:1
+(white on it ~9.7:1). All pass WCAG AA.
 
 **PR rule:** no raw hex in templates. Every new color references a token.
 
-**Note on success states:** `--color-primary` and `--color-success` would
-collapse to the same matcha here, so `--color-success` is dropped — lean on
-iconography or copy for success states instead of a second green.
+## Page pieces
+
+Pages are plain text on the kinari page, without cards. These are the only
+decorations, all styled in `scripts/site.css`:
+
+- **Notice:** the one filled block, white on rope brown at 20px radius. The
+  homepage uses it for the current event and an event page for its facts
+  (when, where, who to call, sessions). One per page. Leave it out when
+  nothing is on.
+- **Rope rule:** a 12px twisted strand under the header and above the footer.
+- **Heading emoji:** hangs in the left margin on desktop and sits inline on a
+  phone. Headings are the only place for emoji.
+- **Sessions:** workshops as rows, each a title, then day and time in rope
+  brown, then the room.
+- **On this page:** a list of section links on long guides, switched on with
+  `toc: true` in the front matter.
 
 ## Surfaces
 
@@ -83,15 +97,17 @@ backdrop-filter: blur(6px); padding: 2rem;`
 ## Typography
 
 - **Family:** `system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`
-- **Scale:** h1 2rem, h2 1.5rem, h3 1.15rem, body 1rem, small 0.75rem
-- **Leading:** 1.6
+- **Scale:** h1 2rem, h2 1.5rem, h3 1.15rem, body 1.0625rem
+- **Leading:** 1.65
+- **No short last lines.** A line holding only two or three leftover words is
+  a defect. Text is set with `text-wrap: balance`, which browsers drop on long
+  paragraphs, so keep a paragraph under about six lines on a phone, and start a new
+  paragraph rather than a hard line break.
 
 ## Spacing & layout
 
 - 8px grid
-- `--max-content-width: 720px` for text-heavy pages
-- `--max-grid-width: 1040px` for listings
-- Between-card rhythm: `space-y-8` mobile, `space-y-12` desktop
+- Text measure 59ch, plus a left margin on desktop for the heading emoji
 
 ## Voice rules
 
@@ -102,7 +118,7 @@ backdrop-filter: blur(6px); padding: 2rem;`
 
 **Don't:**
 
-- Emoji, exclamation marks, chatbot-tone
+- Emoji outside headings, exclamation marks, chatbot-tone
 - Testimonial widgets, rating stars
 - Hero carousels
 - AI-default combos (`bg-white shadow-md rounded-lg text-gray-900`)
@@ -124,9 +140,9 @@ backdrop-filter: blur(6px); padding: 2rem;`
 
 ## This site's accent
 
-| Site                         | Primary              | Register                     |
-| ---------------------------- | -------------------- | ---------------------------- |
-| **ropelabs.org (this repo)** | **matcha `#5f6b3a`** | **Teaching (international)** |
+| Site                         | Primary                  | Register                     |
+| ---------------------------- | ------------------------ | ---------------------------- |
+| **ropelabs.org (this repo)** | **rope brown `#623b20`** | **Teaching (international)** |
 
 Accents for the other sites, and the full strong/loose-link model, live in
 the umbrella repo — see `../DESIGN.md` and `../docs/ecosystem.md`.

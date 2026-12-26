@@ -73,11 +73,14 @@ Deferred infrastructure work is tracked in `TODOS.md`.
 Canonical tokens live in `../DESIGN.md` (umbrella). This repo's local
 `DESIGN.md` mirrors it with a dated sync note.
 
-- Accent: **matcha `#5f6b3a`** — warmer, more approachable teaching register.
+- Accent: **rope brown `#623b20`**, the rope in the logo. Not matcha.
   Shares anchors (kinari page, sumi ink, aizome links) with the
   `tsurineko.org` family; the accent is the distinct axis.
-- Matcha is already wired into `scripts/partials/head.html` as
-  `--color-primary`, shared by both templates.
+- It is wired into `scripts/partials/head.html` as `--color-primary`, shared by
+  both templates.
+- Markdown can use the `notice` and `sessions` blocks (see `content/40c3.md`),
+  and `toc: true` in the front matter adds a section list. `DESIGN.md` says when.
+- No line with only two or three leftover words, on desktop or phone.
 
 ## Voice rules
 
@@ -91,7 +94,7 @@ testimonials, no hero carousels.
   welcome.
 - Cross-links to `tsurineko.org` and `shibari-events.tsurineko.org` are fine.
   Do **not** cross-link to or import content from `ropelabs.be` — treat it as
-  an unrelated brand that happens to share tooling and the matcha family.
+  an unrelated brand that happens to share tooling.
 
 ## Skill routing
 

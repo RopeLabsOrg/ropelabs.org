@@ -40,8 +40,8 @@ Any `.md` file placed inside `content/` is rendered to a matching `.html` file u
 
 1. Create or edit a Markdown file in `content/`. Use front matter to override:
    - `title`, `description`
-   - `sidebarTitle`, `sidebarSummary`
    - `backLinkHref`, `backLinkLabel`
+   - `toc` (`true` lists the page's sections above the first one)
    - `slug` (output filename; may include a path)
 
 2. The HTML files are generated automatically in the `docs/` directory.

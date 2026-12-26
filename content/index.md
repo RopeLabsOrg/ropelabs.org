@@ -5,19 +5,28 @@ sidebarTitle: RopeLabs
 sidebarSummary: A small, queer-friendly group of rope enthusiasts, building a friendly and respectful environment for exploring rope safely and openly.
 ---
 
+<section class="notice">
+<p class="label">Current event</p>
+
+## [40C3](/40c3)
+
+We're at 40C3 (Chaos Communication Congress) in Hamburg, 27 to 30 December. Come and nerd out about rope with us at our assembly.
+
+We have books to read and rope to borrow, and we can help you with a first tie. We're also running beginner workshops with [KinkyGeeks](https://kinkygeeks.de), and a rope jam on the last day.
+
+[Find us at 40C3 →](/40c3)
+
+</section>
+
 ## 👥 Who we are
 
 We are a small, queer-friendly group of rope bondage (shibari) enthusiasts. We build a friendly, respectful space to explore rope safely, learn together, and support each other.
 
-Whether you're brand new or have years of experience, you're welcome at RopeLabs! We mostly run spaces at European hacker camps and community events. Recent events include EMF, Bornhack, Fri3d Camp, WHY2025, and Congress.
+Whether you're brand new or have years of experience, you're welcome at RopeLabs!
+
+We mostly run spaces at European hacker camps and community events. Recent events include EMF, Bornhack, Fri3d Camp, WHY2025, and Congress.
 
 Want to hang with us? Send a message (via [FetLife](https://fetlife.com/RopeLabs) or [Mastodon](https://chaos.social/@RopeLabs)) so we can get you a group chat, or find us at an event and ask.
-
-## 📍 Current Event: [40C3](/40c3)
-
-We're at 40C3 (Chaos Communication Congress) in Hamburg, 27 to 30 December. Come and nerd out about rope with us at our assembly. We have books to read and rope to borrow, and we can help you with a first tie. We're also running beginner workshops with [KinkyGeeks](https://kinkygeeks.de), and a rope jam on the last day.
-
-[Find us at 40C3 →](/40c3)
 
 ## 🎪 What we offer
 
@@ -25,7 +34,9 @@ We host beginner lessons, peer-to-peer support, and open rope jams.
 
 Our goal is to share skills and create a supportive space for people interested in rope, whether you're completely new, rope curious, or a shibari master.
 
-Our events welcome complete beginners, experienced riggers, rope bottoms, switches, self-tyers, and curious onlookers. You can come solo, with a partner or group. You are always free to just watch, ask questions, and opt out of any activity.
+Our events welcome complete beginners, experienced riggers, rope bottoms, switches, self-tyers, and curious onlookers.
+
+You can come solo, with a partner or group. You are always free to just watch, ask questions, and opt out of any activity.
 
 Come talk to us any time to learn more!
 
@@ -33,7 +44,9 @@ Come talk to us any time to learn more!
 
 When you arrive at a RopeLabs event, you'll find a welcoming space where people tie, watch, chat, and decompress. You can say hi to the organisers to get oriented, or simply find a spot to observe.
 
-People engage in rope scenes, practise techniques, and share knowledge. Organisers keep an eye on safety throughout. You can participate as much or as little as you want, watching is completely fine, and you can leave at any time.
+People engage in rope scenes, practise techniques, and share knowledge. Organisers keep an eye on safety throughout.
+
+You can participate as much or as little as you want, watching is completely fine, and you can leave at any time.
 
 ## 🛒 Rope & Safety Kit
 
