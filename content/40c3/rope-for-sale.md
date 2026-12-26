@@ -85,6 +85,8 @@ Donations beyond the cost of our equipment go to the RopeLabs organisation to fu
 
 We're in Hall B2 on the ground floor, next to KinkyGeeks. [Find us on c3nav](https://40c3.c3nav.de/l/f1f52c13-6b17-4b66-a0d1-5a182f224682/).
 
+The surest time to get rope or shears is during our opening hours, when someone from the crew should be there. The times are on our [assembly page](https://events.ccc.de/congress/2026/hub/en/assembly/ropelabs/). We may be around outside those hours too.
+
 If nobody's there, call us on DECT: **64367&nbsp;(6&#8209;HEMP)** or **95883&nbsp;(9&#8209;JUTE)**.
 
 ## Related pages
