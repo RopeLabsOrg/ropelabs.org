@@ -5,3 +5,4 @@ docs/**/*.html
 docs/sitemap.xml
 .gstack/
 docs/robots.txt
+docs/css/site.css
