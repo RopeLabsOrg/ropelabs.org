@@ -1,5 +1,24 @@
 import { $ } from 'bun'
-import { defineConfig } from 'simple-markdown-builder'
+import { defineConfig, type RenderPlan } from 'simple-markdown-builder'
+
+const LEADING_EMOJI = /(<h[12][^>]*>)(\p{Extended_Pictographic}[^\s\w<]*)\s*/gu
+
+const escapeHtml = (text: string) =>
+  text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+
+// Pages with `toc: true` in their front matter get a list of their sections
+// above the first one.
+const addContents = (html: string, plan: RenderPlan) => {
+  if (plan.meta.toc !== 'true') return html
+  const links = plan.headings
+    .filter((heading) => heading.level === 2)
+    .map(({ id, text }) => `<li><a href="#${id}">${escapeHtml(text)}</a></li>`)
+  return html.replace(
+    '<h2 ',
+    () =>
+      `<nav class="toc" aria-label="On this page"><p>On this page</p><ul>${links.join(' ')}</ul></nav>\n<h2 `,
+  )
+}
 
 export default defineConfig({
   baseUrl: 'https://ropelabs.org',
@@ -33,6 +52,11 @@ export default defineConfig({
     linkify: true,
     typographer: true,
   },
+  onPageRendered: (html, plan) =>
+    addContents(html, plan).replace(
+      LEADING_EMOJI,
+      '$1<span class="mark" aria-hidden="true">$2</span>',
+    ),
   // Here rather than in a package.json script because the Pages workflow calls
   // `smb build` directly.
   onPagesWritten: async (_plans, outputDir) => {
