@@ -34,7 +34,7 @@ All of it is ready to tie and comes in 8&nbsp;m lengths.
 
 - **Kiyomi "JBO-free" jute · 6&nbsp;mm**
 
-  Jute made with soybean-based oil instead of JBO, the petroleum oil used on most jute, our Ogawa included. The suggestion is higher because it costs us more.
+  Jute made with soybean-based oil instead of JBO, the petroleum oil used on most jute, our Ogawa included. The suggestion is higher because it costs us more. One of our organisers wrote up [what the research says about JBO and cancer](https://www.kinbakutoday.com/jute-batching-oil-and-the-cancer-claim/): the studies are real, but none tested finished rope on skin.
 
   **Suggested donation: €&nbsp;25 for 8&nbsp;m**
 

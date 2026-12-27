@@ -155,7 +155,7 @@ Avoid:
 - High heat or flames
 - Aggressive breaking-in methods
 
-Most jute uses [jute batching oil](https://shop.tsurineko.org/en/handbook/jute-batching-oil) and may retain a mild smell. Airing and handling reduce this over time.
+Most jute uses [jute batching oil](https://shop.tsurineko.org/en/handbook/jute-batching-oil) and may retain a mild smell. Airing and handling reduce this over time. If you've read that the oil causes cancer, one of our organisers has [gone through the studies](https://www.kinbakutoday.com/jute-batching-oil-and-the-cancer-claim/) for Kinbaku Today.
 
 Many community methods exist for [breaking in raw jute](https://shop.tsurineko.org/en/handbook/break-in-jute). Each trades strength for softness to some degree. The handbook has a longer piece on [what jute wants week to week](https://shop.tsurineko.org/en/handbook/rope-care).
 
