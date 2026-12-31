@@ -117,35 +117,24 @@ Key routing rules:
 - Architecture, "does this design make sense" → invoke /plan-eng-review
 - Design system, brand, "how should this look" → invoke /design-consultation
 - Design review of a plan → invoke /plan-design-review
-- Developer experience of a plan → invoke /plan-devex-review
 - "Review everything", full review pipeline → invoke /autoplan
-- Bugs, errors, "why is this broken", "wtf", "this doesn't work" → invoke /investigate
 - Test the site, find bugs, "does this work" → run it and use it yourself, then
   report what you saw
 - Code review, check the diff, "look at my changes" → invoke /review
 - Visual polish, design audit, "this looks off" → open the page yourself at
   desktop and phone width and fix what looks wrong
-- Developer experience audit, try onboarding → invoke /devex-review
-- Ship, deploy, create a PR, "send it" → invoke /ship
-- Merge + deploy + verify → invoke /land-and-deploy
-- Configure deployment → invoke /setup-deploy
+- Ship, create a PR, merge, deploy and verify, "send it" → invoke /gstack-ship
 - Post-deploy monitoring → invoke /canary
 - Update docs after shipping → invoke /document-release
 - Weekly retro, "how'd we do" → invoke /retro
 - Second opinion, codex review → invoke /codex
-- Safety mode, careful mode, lock it down → invoke /careful or /guard
+- Safety mode, careful mode, lock it down → invoke /careful
 - Restrict edits to a directory → invoke /freeze or /unfreeze
 - Upgrade gstack → invoke /gstack-upgrade
-- Save progress, "save my work" → invoke /context-save
-- Resume, restore, "where was I" → invoke /context-restore
-- Security audit, OWASP, "is this secure" → invoke /cso
-- Make a PDF, document, publication → invoke /make-pdf
 - Launch real browser for QA → invoke /open-gstack-browser
 - Import cookies for authenticated testing → invoke /setup-browser-cookies
 - Performance regression, page speed, benchmarks → invoke /benchmark
 - Review what gstack has learned → invoke /learn
-- Tune question sensitivity → invoke /plan-tune
-- Code quality dashboard → invoke /health
 
 ## gstack (required)
 
