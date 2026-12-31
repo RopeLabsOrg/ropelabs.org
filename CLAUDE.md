@@ -21,7 +21,7 @@ and in classes, not from search.
 ## Stack
 
 - Bun runtime + TypeScript
-- `simple-markdown-builder` v3.2.0 renders `content/*.md` → `docs/` via its
+- `simple-markdown-builder` v3.2.2 renders `content/*.md` → `docs/` via its
   `smb` CLI, configured in `smb.config.ts` at the repo root
 - HTML templates in `scripts/`: `template.html` and `homepage-template.html`
   hold only what differs between them and pull the rest from
@@ -55,8 +55,6 @@ Pages workflow's build step runs the same check on push to `main`, so a broken
 link that reaches `main` fails the deploy and leaves the live site frozen on the
 previous build. There is no unit-test framework;
 `smb.config.ts` is untested.
-
-Deferred infrastructure work is tracked in `TODOS.md`.
 
 ## Content layout
 
