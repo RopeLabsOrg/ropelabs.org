@@ -5,19 +5,6 @@ sidebarTitle: RopeLabs
 sidebarSummary: A small, queer-friendly group of rope enthusiasts, building a friendly and respectful environment for exploring rope safely and openly.
 ---
 
-<section class="notice">
-<p class="label">Current event</p>
-
-## [40C3](/40c3)
-
-We're at 40C3 (Chaos Communication Congress) in Hamburg, 27 to 30&nbsp;December. Come and nerd out about rope with us at our assembly.
-
-We have books to read and rope to borrow, and can help you with a first tie. We're also running beginner workshops with [KinkyGeeks](https://kinkygeeks.de), and a jam on the last day.
-
-[Find us at 40C3 →](/40c3)
-
-</section>
-
 ## 👥 Who we are
 
 We are a small, queer-friendly group of rope bondage (shibari) enthusiasts. We build a friendly, respectful space to explore rope safely, learn together, and support each other.
@@ -129,6 +116,7 @@ RopeLabs is a queer-friendly, sex-positive, and inclusive environment.
 
 ## 📅 Previous Events
 
+- **[40C3](/40c3)** - December 2026
 - **[Fri3d Camp 2026](https://content.fri3d.be/fri3dcamp2026/talk/CWULCX/)** - August 2026
 - **[EMF 2026](https://www.emfcamp.org/schedule/2026/265-beginner-shibari-workshop)** - July 2026
 - **[Bornhack 2026](https://www.bornhack.dk/bornhack-2026/program/shibari-101/)** - July 2026

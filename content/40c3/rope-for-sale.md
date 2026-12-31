@@ -10,6 +10,8 @@ toc: true
 
 # Rope & Safety Kit at 40C3
 
+**This page is from December 2026**, so the stock, suggested donations and DECT numbers are out of date. See our [rope and safety kit guide](/rope-and-safety-kit) for where to buy rope year-round.
+
 Some people try rope at Congress and want to carry on at home, so we've brought some to share. It's all on a **pay-what-you-want (donation) basis**, while it lasts.
 
 You're just as welcome at our assembly if you don't take anything home. We have rope to borrow, too.
