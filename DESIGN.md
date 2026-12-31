@@ -81,6 +81,11 @@ decorations, all styled in `scripts/site.css`:
   phone. Headings are the only place for emoji.
 - **Sessions:** workshops as rows, each a title, then day and time in rope
   brown, then the room.
+- **Places:** rope spaces grouped by country, then city, with the city in rope
+  brown on the left (above on a phone). Links to every country sit on top, and
+  a country with more than eight places also links to its cities. On desktop
+  the block runs 6rem past the text measure so most descriptions fit on one
+  line.
 - **On this page:** a list of section links on long guides, switched on with
   `toc: true` in the front matter.
 
