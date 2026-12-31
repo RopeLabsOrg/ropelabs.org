@@ -69,10 +69,10 @@ a:hover {
 
 ## Page pieces
 
-Pages are plain text on the kinari page, without cards. These are the only
-decorations, all styled in `scripts/site.css`:
+Pages are plain text on the kinari page, without cards apart from the
+navigation box. These are the only decorations, all styled in `scripts/site.css`:
 
-- **Notice:** the one filled block, white on rope brown at 20px radius. The
+- **Notice:** the one solid block, white on rope brown at 20px radius. The
   homepage uses it for the current event and an event page for its facts
   (when, where, who to call, sessions). One per page. Leave it out when
   nothing is on.
@@ -83,11 +83,17 @@ decorations, all styled in `scripts/site.css`:
   brown, then the room.
 - **Places:** rope spaces grouped by country, then city, with the city in rope
   brown on the left (above on a phone). Links to every country sit on top, and
-  a country with more than eight places also links to its cities. On desktop
+  a country with more than eight places also links to its cities. These links
+  stay plain and underlined, a level below the navigation box. On desktop
   the block runs 6rem past the text measure so most descriptions fit on one
   line.
-- **On this page:** a list of section links on long guides, switched on with
-  `toc: true` in the front matter.
+- **Navigation box:** one link per row with hairlines between, on a box of rope
+  brown at 9% with 20px corners. A right arrow opens another page, a down arrow
+  goes further down this one. It has two uses:
+  - **On this page:** the section links on long guides, switched on with
+    `toc: true` in the front matter.
+  - **Main pages:** under the homepage header, each with a few words on what it
+    is for. The list is in `scripts/homepage-template.html`.
 
 ## Surfaces
 

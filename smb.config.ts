@@ -20,7 +20,7 @@ const addContents = (html: string, plan: RenderPlan) => {
   return html.replace(
     '<h2 ',
     () =>
-      `<nav class="toc" aria-label="On this page"><p>On this page</p><ul>${links.join(' ')}</ul></nav>\n<h2 `,
+      `<nav class="rows" aria-label="On this page"><p>On this page</p><ul>${links.join(' ')}</ul></nav>\n<h2 `,
   )
 }
 
@@ -33,7 +33,7 @@ const PLACE = /^(<a .*?<\/a>.*?), (.*?) - (.*)$/s
 const MANY_PLACES = 8
 
 const linkList = (className: string, label: string, items: string[]) =>
-  `<nav class="toc ${className}" aria-label="${label}"><ul>${items.map((item) => `<li>${item}</li>`).join(' ')}</ul></nav>`
+  `<nav class="${className}" aria-label="${label}"><ul>${items.map((item) => `<li>${item}</li>`).join(' ')}</ul></nav>`
 
 const groupPlaces = (html: string) =>
   html.replace(PLACES, (_, open: string, body: string, close: string) => {
@@ -83,7 +83,7 @@ const groupPlaces = (html: string) =>
         ].join('\n')
       },
     )
-    return `${open}${linkList('countries', 'Countries', countries)}${sections}${close}`
+    return `${open}<p>Rope spaces by country</p>${linkList('countries', 'Countries', countries)}${sections}${close}`
   })
 
 export default defineConfig({
