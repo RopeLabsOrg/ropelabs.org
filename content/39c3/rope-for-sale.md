@@ -10,7 +10,7 @@ toc: true
 
 # Rope & Safety Kit for Sale at 39c3
 
-**This page is from December 2025**, so the prices and DECT numbers are out of date. See [what we have at 40C3](/40c3/rope-for-sale) instead.
+**This page is from December 2025**, so the prices and DECT numbers are out of date. See our [rope and safety kit guide](/rope-and-safety-kit) for where to buy rope year-round.
 
 Want to go home with rope you can use right away?
 

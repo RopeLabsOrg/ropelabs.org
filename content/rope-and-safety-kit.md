@@ -107,7 +107,7 @@ We sometimes also have shibari rope spikes:
 - **Print spikes** – Leave decorative pressure prints
 - **Standard spikes** – Slide onto rope to create focused pressure
 
-Check individual event pages for current availability, for example [40C3](/40c3/rope-for-sale).
+Check individual event pages for current availability.
 
 ### Outside of events
 

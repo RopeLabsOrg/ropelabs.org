@@ -78,8 +78,9 @@ Canonical tokens live in `../DESIGN.md` (umbrella). This repo's local
   `tsurineko.org` family; the accent is the distinct axis.
 - It is wired into `scripts/partials/head.html` as `--color-primary`, shared by
   both templates.
-- Markdown can use the `notice` and `sessions` blocks (see `content/40c3.md`),
-  and `toc: true` in the front matter adds a section list. `DESIGN.md` says when.
+- Markdown can use the `notice` block (see `DESIGN.md`) and the `sessions` block
+  (see `content/40c3.md`), and `toc: true` in the front matter adds a section
+  list. `DESIGN.md` says when.
 - Body text fills its lines (`text-wrap: pretty`). Only headings are balanced.
 
 ## Voice rules
