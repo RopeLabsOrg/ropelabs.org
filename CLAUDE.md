@@ -78,9 +78,15 @@ Canonical tokens live in `../DESIGN.md` (umbrella). This repo's local
   `tsurineko.org` family; the accent is the distinct axis.
 - It is wired into `scripts/partials/head.html` as `--color-primary`, shared by
   both templates.
-- Markdown can use the `notice` block (see `DESIGN.md`) and the `sessions` block
-  (see `content/40c3.md`), and `toc: true` in the front matter adds a section
-  list. `DESIGN.md` says when.
+- Markdown can use the `notice` block (see `DESIGN.md`), the `sessions` block
+  (see `content/40c3.md`) and the `places` block (see
+  `content/where-to-learn-more.md`), and `toc: true` in the front matter adds a
+  section list. `DESIGN.md` says when.
+- In a `places` block, write a place as `- [Name](url), City - description`
+  under its country's `###` heading. Two cities are `City and City`, and the
+  place is listed under both. `smb.config.ts` sorts and groups them by city, and
+  the build fails on a line it can't read. Only name the language when it isn't
+  the country's own.
 - Body text fills its lines (`text-wrap: pretty`). Only headings are balanced.
 
 ## Voice rules
@@ -111,33 +117,24 @@ Key routing rules:
 - Architecture, "does this design make sense" → invoke /plan-eng-review
 - Design system, brand, "how should this look" → invoke /design-consultation
 - Design review of a plan → invoke /plan-design-review
-- Developer experience of a plan → invoke /plan-devex-review
 - "Review everything", full review pipeline → invoke /autoplan
-- Bugs, errors, "why is this broken", "wtf", "this doesn't work" → invoke /investigate
-- Test the site, find bugs, "does this work" → invoke /qa (or /qa-only for report only)
+- Test the site, find bugs, "does this work" → run it and use it yourself, then
+  report what you saw
 - Code review, check the diff, "look at my changes" → invoke /review
-- Visual polish, design audit, "this looks off" → invoke /design-review
-- Developer experience audit, try onboarding → invoke /devex-review
-- Ship, deploy, create a PR, "send it" → invoke /ship
-- Merge + deploy + verify → invoke /land-and-deploy
-- Configure deployment → invoke /setup-deploy
+- Visual polish, design audit, "this looks off" → open the page yourself at
+  desktop and phone width and fix what looks wrong
+- Ship, create a PR, merge, deploy and verify, "send it" → invoke /gstack-ship
 - Post-deploy monitoring → invoke /canary
 - Update docs after shipping → invoke /document-release
 - Weekly retro, "how'd we do" → invoke /retro
 - Second opinion, codex review → invoke /codex
-- Safety mode, careful mode, lock it down → invoke /careful or /guard
+- Safety mode, careful mode, lock it down → invoke /careful
 - Restrict edits to a directory → invoke /freeze or /unfreeze
 - Upgrade gstack → invoke /gstack-upgrade
-- Save progress, "save my work" → invoke /context-save
-- Resume, restore, "where was I" → invoke /context-restore
-- Security audit, OWASP, "is this secure" → invoke /cso
-- Make a PDF, document, publication → invoke /make-pdf
 - Launch real browser for QA → invoke /open-gstack-browser
 - Import cookies for authenticated testing → invoke /setup-browser-cookies
 - Performance regression, page speed, benchmarks → invoke /benchmark
 - Review what gstack has learned → invoke /learn
-- Tune question sensitivity → invoke /plan-tune
-- Code quality dashboard → invoke /health
 
 ## gstack (required)
 

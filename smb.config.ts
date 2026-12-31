@@ -1,5 +1,9 @@
 import { $ } from 'bun'
-import { defineConfig, type RenderPlan } from 'simple-markdown-builder'
+import {
+  defineConfig,
+  slugifyAnchor,
+  type RenderPlan,
+} from 'simple-markdown-builder'
 
 const LEADING_EMOJI = /(<h[12][^>]*>)(\p{Extended_Pictographic}[^\s\w<]*)\s*/gu
 
@@ -19,6 +23,68 @@ const addContents = (html: string, plan: RenderPlan) => {
       `<nav class="toc" aria-label="On this page"><p>On this page</p><ul>${links.join(' ')}</ul></nav>\n<h2 `,
   )
 }
+
+// `<div class="places">` holds a heading per country and one bullet per place,
+// `[Name](url), City - description`. Groups the places by city and adds links to
+// each country, plus links to each city where a country has a lot of places.
+const PLACES = /(<div class="places">)(.*?)(<\/div>)/s
+const COUNTRY = /<h3 id="([^"]+)"[^>]*>(.*?)<\/h3>\s*<ul>(.*?)<\/ul>/gs
+const PLACE = /^(<a .*?<\/a>.*?), (.*?) - (.*)$/s
+const MANY_PLACES = 8
+
+const linkList = (className: string, label: string, items: string[]) =>
+  `<nav class="toc ${className}" aria-label="${label}"><ul>${items.map((item) => `<li>${item}</li>`).join(' ')}</ul></nav>`
+
+const groupPlaces = (html: string) =>
+  html.replace(PLACES, (_, open: string, body: string, close: string) => {
+    const countries: string[] = []
+    const sections = body.replace(
+      COUNTRY,
+      (section, id: string, country: string, list: string) => {
+        const places = [...list.matchAll(/<li>(.*?)<\/li>/gs)]
+        const cities = new Map<string, string[]>()
+        for (const [, place] of places) {
+          const match = place.match(PLACE)
+          if (!match) {
+            throw new Error(
+              `${country}: write a place as "[Name](url), City - description", not "${place}"`,
+            )
+          }
+          const [, name, location, description] = match
+          for (const city of location.split(' and ')) {
+            const entry = `<li>${name}<p>${description}</p></li>`
+            cities.set(city, [...(cities.get(city) ?? []), entry])
+          }
+        }
+        const groups = [...cities]
+          .sort(([a], [b]) => a.localeCompare(b, 'en'))
+          .map(([city, entries]) => ({
+            id: `${id}-${slugifyAnchor(city)}`,
+            // "Greve (near Copenhagen)": the part in brackets is set smaller.
+            label: city.replace(/\(.*\)$/, '<small>$&</small>'),
+            entries,
+          }))
+        countries.push(
+          `<a href="#${id}">${country}</a> <small>${places.length}</small>`,
+        )
+        return [
+          section.slice(0, section.indexOf('<ul>')),
+          places.length > MANY_PLACES
+            ? linkList(
+                'cities',
+                `Cities in ${country}`,
+                groups.map((city) => `<a href="#${city.id}">${city.label}</a>`),
+              )
+            : '',
+          ...groups.map(
+            (city) =>
+              `<section class="city"><h4 id="${city.id}">${city.label}</h4><ul>${city.entries.join('')}</ul></section>`,
+          ),
+        ].join('\n')
+      },
+    )
+    return `${open}${linkList('countries', 'Countries', countries)}${sections}${close}`
+  })
 
 export default defineConfig({
   baseUrl: 'https://ropelabs.org',
@@ -53,7 +119,7 @@ export default defineConfig({
     typographer: true,
   },
   onPageRendered: (html, plan) =>
-    addContents(html, plan).replace(
+    addContents(groupPlaces(html), plan).replace(
       LEADING_EMOJI,
       '$1<span class="mark" aria-hidden="true">$2</span>',
     ),

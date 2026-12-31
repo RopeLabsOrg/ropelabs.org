@@ -15,16 +15,17 @@ If this is not possible, there are plenty of [good websites with online tutorial
 
 ## Offline Suggestions
 
-A good place to search for in person events is [FetLife.com](https://fetlife.com).
+A good place to search for in person events is [FetLife.com](https://fetlife.com). Search there for rope jams, peer rope, and workshops in your city.
 
-We're slowly building a list of places we recommend. Opening an [issue](https://github.com/ropelabsorg/ropelabs.org/issues) or [pull request](https://github.com/ropelabsorg/ropelabs.org/pulls) on [GitHub](https://github.com/ropelabsorg/ropelabs.org) for the team to review is encouraged!
+We're slowly building this list of places we recommend. If you know a great local space that's missing, please open an [issue](https://github.com/ropelabsorg/ropelabs.org/issues) or a [pull request](https://github.com/ropelabsorg/ropelabs.org/pulls) on [GitHub](https://github.com/ropelabsorg/ropelabs.org).
+
+<div class="places">
 
 ### Austria
 
 - [Kinbaku Studio Vienna](https://kinbaku.at), Vienna - classes, workshops, and regular events
 - [Querverbindungen](https://www.querverbindungen.at), Vienna - bondage jams, munch, and workshops
 - [Rope Rebels](https://sites.google.com/view/roperebelsvienna/home), Vienna - queer-friendly rope space with monthly jams and workshops
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### Belgium
 
@@ -34,21 +35,18 @@ We're slowly building a list of places we recommend. Opening an [issue](https://
 - [Nicolas' Rope Dojo](https://dojo.a-nicolas.art), Brussels - shibari classes and workshops
 - [Subspace](https://subspace-bxl.be), Brussels - shibari studio with classes, rope jams and a hemp webshop
 - [Shibari-Tantra](https://www.shibari-tantra.be/en), Ghent - free monthly introduction, levelled classes and a rope jam, with a tantra slant
-- [Tsuri Neko](https://tsurineko.org), Leuven (our rope space) - Lessons, workshops and [rope jams](https://tsurineko.org/rope-jams-leuven)
+- [Tsuri Neko](https://tsurineko.org) (our rope space), Leuven - Lessons, workshops and [rope jams](https://tsurineko.org/rope-jams-leuven)
 - [Peer Rope](https://www.peerropeleuven.com), Leuven - peer learning and practice sessions
 - [Atelier Mae](https://www.atelier-mae-shibari.com), Namur - shibari classes and rope jams, in French
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### Canada
 
 - [Birdhaus](https://www.birdhausto.com/ropeeducation), Toronto - rope classes, jams and parties
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### Czechia
 
 - [Bad Reputation](https://badreputation.cz), Brno - open rope jams, intro evenings for complete beginners and weekend workshops
 - [Subspace Studio](https://subspacestudio.cz), Prague - twice-weekly rope jams, a monthly jam for newcomers, and regular classes
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### Denmark
 
@@ -58,21 +56,18 @@ We're slowly building a list of places we recommend. Opening an [issue](https://
 
 ### Estonia
 
-- [Köieparadiis](https://www.koieparadiis.ee), Tallinn - beginner courses and practice evenings, in Estonian
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
+- [Köieparadiis](https://www.koieparadiis.ee), Tallinn - beginner courses and practice evenings
 
 ### Finland
 
 - [Helsinki Shibari](https://www.helsinkishibari.com/peer-rope), Helsinki - volunteer-run peer rope most Fridays, all levels, come alone or with others
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### France
 
-- [École des Cordes](https://www.ecoledescordes.com), Joinville-le-Pont (near Paris) - initiation days, courses and supervised practice, in French
-- [Association EDO](https://www.asso-edo.fr), Nantes and Rennes - intro workshops, beginner classes and rope jams, in French
+- [École des Cordes](https://www.ecoledescordes.com), Joinville-le-Pont (near Paris) - initiation days, courses and supervised practice
+- [Association EDO](https://www.asso-edo.fr), Nantes and Rennes - intro workshops, beginner classes and rope jams
 - [Atelier Simonet](https://ateliersimonet.com/), Paris - shibari workshops and events
-- [Asso Shibari Alsace](https://asso.shibari.alsace), Strasbourg - association with initiations, a beginner cycle and peer rope, in French
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
+- [Asso Shibari Alsace](https://asso.shibari.alsace), Strasbourg - association with initiations, a beginner cycle and peer rope
 
 ### Germany
 
@@ -82,39 +77,36 @@ We're slowly building a list of places we recommend. Opening an [issue](https://
 - [KOR Berlin](https://www.korberlin.com), Berlin - educational classes and community gatherings
 - [Shibari Studio Berlin](https://www.shibari-studio.com), Berlin - artist-led studio with workshops, private tuition and online courses
 - [Social Rope Lab](https://ropelab.de/), Bremen - rope practice and education
-- [Queertopia](https://www.queertopia.studio), Cologne - queer-led shibari studio with beginner courses, workshops and rope jams, in German
-- [RIGGOROS](https://riggoros.love), Cologne and Bochum - non-profit with a monthly beginner-friendly rope meet-up in each city, in German
-- [Boundaries](https://boundaries.fun), Dresden - queer-friendly Monday rope jam and workshops, in German
+- [Queertopia](https://www.queertopia.studio), Cologne - queer-led shibari studio with beginner courses, workshops and rope jams
+- [RIGGOROS](https://riggoros.love), Cologne and Bochum - non-profit with a monthly beginner-friendly rope meet-up in each city
+- [Boundaries](https://boundaries.fun), Dresden - queer-friendly Monday rope jam and workshops
 - [Mie Neko](https://mieneko.com/en/), Essen and Münster - feminist shibari workshops for all levels, private lessons and rope jams
-- [Liebensfreude](https://www.liebensfreude.com/bondage-in-freiburg/), Freiburg - open rope evenings and beginner courses, in German
-- [Bondage Project](https://bondage-hamburg.de), Hamburg - beginner evenings and weekend intensives with Matthias Grimme and Nicole, in German
-- [Fuck Yeah](https://fuckyeah.shop/workshops/), Hamburg - queer-feminist sex shop collective with beginner shibari workshops, book early, in German
-- [Knotenpunkt Hamburg](https://knotenpunkthh.de), Hamburg - modular shibari course from first knots, plus workshops and rope jams, in German
-- [TüdelTreff](https://www.catonium.com/stammtische/tuedeltreff-2/), Hamburg - rope meet-up on the second and fourth Tuesday, with a beginners' mini-workshop, in German
+- [Liebensfreude](https://www.liebensfreude.com/bondage-in-freiburg/), Freiburg - open rope evenings and beginner courses
+- [Bondage Project](https://bondage-hamburg.de), Hamburg - beginner evenings and weekend intensives with Matthias Grimme and Nicole
+- [Fuck Yeah](https://fuckyeah.shop/workshops/), Hamburg - queer-feminist sex shop collective with beginner shibari workshops, book early
+- [Knotenpunkt Hamburg](https://knotenpunkthh.de), Hamburg - modular shibari course from first knots, plus workshops and rope jams
+- [TüdelTreff](https://www.catonium.com/stammtische/tuedeltreff-2/), Hamburg - rope meet-up on the second and fourth Tuesday, with a beginners' mini-workshop
 - [WolfRope](https://wolfrope.de), Karlsruhe - beginner courses, workshops and open training for couples
-- [Tüdeltreff Kiel](https://ttkiel.de), Kiel - rope meet-ups with a beginners' round, plus workshops, in German
-- [ReikiRopes](https://reikiropes.wordpress.com), Leipzig - small-group rope classes, alone or in pairs, in German
-- [Bondage Workplace](https://mainzer-seilshop.de/content/9-events), Mainz - rope jams, beginner workshops and a rope shop, queer-run, in German
-- [BightNight](https://bightnight.de), Munich - monthly rope jam, all levels, and occasional workshops, in German
-- [Shibari Dōjō München](https://shibaridojomunich.de), Munich - weekly training and monthly beginner workshops, in German
-- [Münster Rope Connection](https://www.ropeconnection.de), Münster - peer rope meet-up twice a month, in German
-- [Knotenpunkt Nürnberg](https://knotenpunkt-nbg.de), Nuremberg - non-profit with a monthly open rope meet-up and beginner workshop, in German
+- [Tüdeltreff Kiel](https://ttkiel.de), Kiel - rope meet-ups with a beginners' round, plus workshops
+- [ReikiRopes](https://reikiropes.wordpress.com), Leipzig - small-group rope classes, alone or in pairs
+- [Bondage Workplace](https://mainzer-seilshop.de/content/9-events), Mainz - rope jams, beginner workshops and a rope shop, queer-run
+- [BightNight](https://bightnight.de), Munich - monthly rope jam, all levels, and occasional workshops
+- [Shibari Dōjō München](https://shibaridojomunich.de), Munich - weekly training and monthly beginner workshops
+- [Münster Rope Connection](https://www.ropeconnection.de), Münster - peer rope meet-up twice a month
+- [Knotenpunkt Nürnberg](https://knotenpunkt-nbg.de), Nuremberg - non-profit with a monthly open rope meet-up and beginner workshop
 - [The KnotArt](https://fetlife.com/KnotArt), Oldenburg - rope art and shibari workshops
-- [Frictions](https://stadtgestalten.org/frictions/), Rostock - monthly open rope meet-up with a short intro each time, in German
+- [Frictions](https://stadtgestalten.org/frictions/), Rostock - monthly open rope meet-up with a short intro each time
 - [Sakura Rope](https://www.sakura-rope.de), Schwieberdingen (near Stuttgart) - shibari school with beginner courses and regular rope meet-ups
 - [Zwielicht Studio](https://www.zwielicht-studio.de), Wuppertal - rope studio with a twice-monthly open rope evening, beginner training and workshops
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### Italy
 
-- [Scuola di Bondage](https://www.scuoladibondage.it), Rome - shibari school since 2011 with beginner courses, open days and practice sessions, in Italian
+- [Scuola di Bondage](https://www.scuoladibondage.it), Rome - shibari school since 2011 with beginner courses, open days and practice sessions
 - [Peony Studio](https://peonystudio.net), Turin - open days, rope jams and foundation courses, in Italian and some English
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### Luxembourg
 
 - [L-corde](https://l-corde.com), Luxembourg City - private and small-group lessons, plus workshops at the Rainbow Center
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### Netherlands
 
@@ -125,25 +117,21 @@ We're slowly building a list of places we recommend. Opening an [issue](https://
 - [RopeJam Groningen](https://ropejam.nl), Groningen - monthly community rope jam for all levels, plus occasional workshops
 - [Ellipsis Rope](https://www.instagram.com/ellipsisropeevents), Rotterdam - workshops, community, and hand-finished rope
 - [ButterflyBondage](https://butterflybondage.com), Utrecht - beginner and themed workshops for couples, private lessons
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### Poland
 
 - [MyShibariLife](https://myshibari.life/en/home-2/), Kraków - levelled classes and weekly practice, teaching since 2017
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### South Africa
 
 - [Embodiment Rope Space](https://www.embodimentropespace.co.za), Cape Town - beginner-friendly classes and rope jams
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### Spain
 
 - [Espacio Nos](https://www.espacionos.com), Barcelona - one-day shibari intros in Spanish and English, mainly for LGBTQI+ people and women
 - [Rope Jam Barcelona](https://www.ropejam.org), Barcelona - weekly Sunday rope jam
 - [Shizen Studio](https://www.instagram.com/shizenstudio.bcn), Barcelona - shibari studio with workshops, see Instagram for dates
-- [Madrid Shibari Dojo](https://www.madridshibari.com), Madrid - beginner courses, private lessons and rope jams, in Spanish
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
+- [Madrid Shibari Dojo](https://www.madridshibari.com), Madrid - beginner courses, private lessons and rope jams
 
 ### Switzerland
 
@@ -153,7 +141,6 @@ We're slowly building a list of places we recommend. Opening an [issue](https://
 - [Secret56](https://secret56.ch), Dietlikon (near Zurich) - beginner labs, private lessons and the Seilschaften rope jam
 - [Harukumo-Juku](https://harukumo.com), Koblenz (Aargau) - private lessons and small workshops in Yukimura-ryu, beginners included
 - [Bondage Jam at Serrat(u)s](https://www.serratus.ch/shibari-bondage-jam/), Zurich - regular rope jams, with newcomer intros and beginner workshops
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
 
 ### United Kingdom
 
@@ -164,7 +151,8 @@ We're slowly building a list of places we recommend. Opening an [issue](https://
 - [Rope Jam Studio](https://www.ropejam.co.uk), London - Thursday open rope jams and a foundations course for beginners, come alone or together
 - [Studio Ma](https://www.studioma.org.uk), London - foundations programme and drop-in evening classes
 - [Studio Strawberry](https://www.instagram.com/studio_strawberry_kinbaku), Manchester - kinbaku studio, see Instagram for dates
-- Search [FetLife.com](https://fetlife.com) for rope jams, peer rope, and workshops in your city
+
+</div>
 
 ## Online Suggestions
 
