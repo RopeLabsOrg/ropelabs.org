@@ -219,6 +219,82 @@ body {
   align-items: center;
 }
 
+/* Places to tie, grouped by city in smb.config.ts. */
+.content .places small {
+  font-size: 0.875em;
+  font-weight: 400;
+  color: var(--color-muted);
+}
+.content .places .toc {
+  margin: 0 0 0.5rem;
+}
+.content .places .cities small {
+  margin-left: 0.35em;
+}
+.content .places .countries ul {
+  columns: 2;
+  column-gap: 1.25rem;
+}
+.content .places .countries li {
+  display: block;
+  margin: 0;
+  break-inside: avoid;
+}
+.content .places h3 {
+  margin-top: 2.75rem;
+  font-size: 1.3rem;
+}
+.content .city {
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--color-border);
+}
+.content .city h4 {
+  margin: 0;
+  line-height: inherit;
+  color: var(--color-primary);
+}
+.content .city ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.content .city li {
+  margin: 0;
+}
+.content .city li + li {
+  margin-top: 0.5rem;
+}
+.content .city p {
+  margin: 0;
+}
+.content .city p::first-letter {
+  text-transform: uppercase;
+}
+@media (min-width: 768px) {
+  .content .places .countries ul {
+    columns: 3;
+  }
+  .content .city {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    gap: 1.25rem;
+  }
+  .content .city h4 small {
+    display: block;
+    line-height: 1.3;
+  }
+}
+/* Wider than the text measure, so most descriptions fit on one line. */
+@media (min-width: 1024px) {
+  .content .places {
+    margin-right: -6rem;
+  }
+  .content .city li,
+  .content .city p {
+    max-width: none;
+  }
+}
+
 /* Lists of links and session titles need room for a thumb. */
 @media (max-width: 767px) {
   .content li {
