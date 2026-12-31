@@ -9,7 +9,7 @@
     "test": "smb build --clean"
   },
   "dependencies": {
-    "simple-markdown-builder": "^3.2.0"
+    "simple-markdown-builder": "^3.2.2"
   },
   "devDependencies": {
     "@types/node": "^24.10.4",
