@@ -120,9 +120,11 @@ Key routing rules:
 - Developer experience of a plan → invoke /plan-devex-review
 - "Review everything", full review pipeline → invoke /autoplan
 - Bugs, errors, "why is this broken", "wtf", "this doesn't work" → invoke /investigate
-- Test the site, find bugs, "does this work" → invoke /qa (or /qa-only for report only)
+- Test the site, find bugs, "does this work" → run it and use it yourself, then
+  report what you saw
 - Code review, check the diff, "look at my changes" → invoke /review
-- Visual polish, design audit, "this looks off" → invoke /design-review
+- Visual polish, design audit, "this looks off" → open the page yourself at
+  desktop and phone width and fix what looks wrong
 - Developer experience audit, try onboarding → invoke /devex-review
 - Ship, deploy, create a PR, "send it" → invoke /ship
 - Merge + deploy + verify → invoke /land-and-deploy
