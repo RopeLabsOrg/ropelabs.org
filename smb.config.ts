@@ -125,7 +125,20 @@ export default defineConfig({
     ),
   // Here rather than in a package.json script because the Pages workflow calls
   // `smb build` directly.
-  onPagesWritten: async (_plans, outputDir) => {
-    await $`bunx tailwindcss -i scripts/site.css -o ${outputDir}/css/site.css --minify`.quiet()
+  onPagesWritten: async (plans, outputDir) => {
+    const stylesheet = `${outputDir}/css/site.css`
+    await $`bunx tailwindcss -i scripts/site.css -o ${stylesheet} --minify`.quiet()
+    // GitHub Pages lets browsers keep files for ten minutes, so without this a
+    // returning visitor gets a new page with the old styles.
+    const version = Bun.hash(await Bun.file(stylesheet).text()).toString(36)
+    await Promise.all(
+      plans.map(async ({ outputPath }) => {
+        const html = await Bun.file(outputPath).text()
+        await Bun.write(
+          outputPath,
+          html.replace('/css/site.css', `/css/site.css?v=${version}`),
+        )
+      }),
+    )
   },
 })
