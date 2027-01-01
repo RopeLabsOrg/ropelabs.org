@@ -31,8 +31,7 @@ and in classes, not from search.
   hook in `smb.config.ts` builds `scripts/site.css` into `docs/css/site.css`
   (gitignored). It only scans `scripts/**/*.html`, so a utility class used in
   `content/*.md` gets no CSS
-- Deploy: GitHub Pages on push to `main`, via the reusable workflow in
-  `simple-markdown-builder` (pinned to a release tag)
+- Deploy: GitHub Pages on push to `main`, via `.github/workflows/pages.yml`
 - Prettier via `bun run format`
 - `.claude/hooks/` — pre-tool gstack-check hook
 
@@ -50,7 +49,7 @@ a fresh Pages checkout.
 
 Absolute URLs are NOT checked, `https://ropelabs.org/…` included, so the three
 event links on the homepage can rot silently and a same-site link written in
-full skips the check. `ci.yml` runs it on every pull request, and the reusable
+full skips the check. `ci.yml` runs it on every pull request, and the
 Pages workflow's build step runs the same check on push to `main`, so a broken
 link that reaches `main` fails the deploy and leaves the live site frozen on the
 previous build. There is no unit-test framework;
