@@ -197,26 +197,89 @@ body {
   color: var(--color-primary);
 }
 
-.content .toc {
-  margin-top: 1.5rem;
+/* Navigation: "On this page", and the main pages on the homepage. */
+.rows {
+  margin-inline: -0.5rem;
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--color-primary) 9%, transparent);
 }
-.content .toc p {
-  margin: 0;
+.content .rows {
+  margin-top: 1.75rem;
+  padding-top: 1rem;
+}
+.content .rows p {
+  margin-bottom: 0.6rem;
   font-weight: 600;
 }
-.content .toc ul {
+.rows ul {
+  margin: 0;
   padding: 0;
   list-style: none;
-  text-wrap: balance;
 }
-.content .toc li {
-  display: inline-block;
-  margin: 0 1.25rem 0 0;
+.rows li {
+  max-width: none;
+  margin: 0;
+  border-top: 1px solid var(--color-border);
 }
-.content .toc a {
-  display: inline-flex;
-  min-height: 44px;
+.rows.pages li:first-child {
+  border-top: 0;
+}
+.rows a {
+  display: grid;
+  grid-template-columns: 1fr auto;
   align-items: center;
+  column-gap: 1rem;
+  min-height: 48px;
+  padding: 0.5rem 0;
+  color: var(--color-secondary);
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.rows a:hover {
+  color: var(--color-primary);
+}
+/* Right for another page, down for further down this one. The second value has
+ * an empty text alternative, so screen readers skip the arrow. */
+.rows a::after {
+  color: var(--color-primary);
+  content: '→';
+  content: '→' / '';
+}
+.rows a[href^='#']::after {
+  content: '↓';
+  content: '↓' / '';
+}
+.rows strong {
+  font-weight: inherit;
+}
+.rows span {
+  color: var(--color-muted);
+  font-size: 1rem;
+  font-weight: 400;
+}
+.rows.pages a {
+  row-gap: 0.25rem;
+  padding: 0.6rem 0;
+}
+.rows.pages a::after {
+  grid-area: 1 / 2 / 3;
+}
+@media (min-width: 768px) {
+  .rows.pages a {
+    grid-template-columns: 13rem 1fr auto;
+  }
+  .rows.pages a::after {
+    grid-area: 1 / 3;
+  }
+}
+/* From here the page has room beside the text, so the rows line up with it. */
+@media (min-width: 1024px) {
+  .rows {
+    margin-inline: -1.5rem;
+    padding-inline: 1.5rem;
+  }
 }
 
 /* Places to tie, grouped by city in smb.config.ts. */
@@ -225,8 +288,29 @@ body {
   font-weight: 400;
   color: var(--color-muted);
 }
-.content .places .toc {
-  margin: 0 0 0.5rem;
+/* Country and city links, plainer than "On this page" above them. */
+.content .places > p {
+  margin: 1.25rem 0 0.25rem;
+  color: var(--color-muted);
+  font-size: 1rem;
+}
+.content .places nav {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+.content .places nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.content .places nav li {
+  display: inline-block;
+  margin: 0 1.25rem 0 0;
+}
+.content .places nav a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
 }
 .content .places .cities small {
   margin-left: 0.35em;
@@ -297,10 +381,10 @@ body {
 
 /* Lists of links and session titles need room for a thumb. */
 @media (max-width: 767px) {
-  .content li {
+  .content li:not(nav li) {
     margin: 0.5rem 0;
   }
-  .content li:not(.toc li) a {
+  .content li:not(nav li) a {
     display: inline-block;
     margin-block: -0.5rem;
     padding-block: 0.5rem;
